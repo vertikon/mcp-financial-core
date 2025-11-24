@@ -1,4 +1,4 @@
-module github.com/vertikon/mcp-hulk
+module github.com/vertikon/mcp-financial-core
 
 go 1.24.0
 

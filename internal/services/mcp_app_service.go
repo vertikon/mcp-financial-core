@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	domainservices "github.com/vertikon/mcp-hulk/internal/domain/services"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-financial-core/internal/application/dtos"
+	"github.com/vertikon/mcp-financial-core/internal/domain/entities"
+	"github.com/vertikon/mcp-financial-core/internal/domain/repositories"
+	domainservices "github.com/vertikon/mcp-financial-core/internal/domain/services"
+	"github.com/vertikon/mcp-financial-core/internal/domain/value_objects"
+	"github.com/vertikon/mcp-financial-core/pkg/logger"
 	"go.uber.org/zap"
 )
 

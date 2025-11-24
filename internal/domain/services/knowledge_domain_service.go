@@ -4,7 +4,7 @@ package services
 import (
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-financial-core/internal/domain/entities"
 )
 
 // KnowledgeDomainService provides domain logic for Knowledge operations
